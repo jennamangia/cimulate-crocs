@@ -34,5 +34,17 @@
     "source": "image (6).png",
     "bytes": 349770,
     "sha256": "e089571b13a6cd1a9458c52c72adcaa8f5df4d646e2bdc620b2dfcf510d62a39"
+  },
+  {
+    "path": "/images/crocs/back-to-school-shoes.webp",
+    "source": "Crocs/7d4dbacc-9cf4-47f9-9b0b-ddbb50d87a43.webp",
+    "bytes": 53472,
+    "sha256": "cdd675a12e7eb371efcd84eb7510cea845d2e8a493fdde390af6dd531e174777"
+  },
+  {
+    "path": "/images/crocs/asics-back-to-school-shoes.webp",
+    "source": "Crocs/6b80e524-eb58-49d7-bcee-e8df4655af0d.webp",
+    "bytes": 43868,
+    "sha256": "5517ec60408d0a5db3679daaf43bf8adb6e50630ad81aae5cc32fc6c3c9424b7"
   }
 ]

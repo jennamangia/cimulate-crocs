@@ -6,13 +6,13 @@ import { account } from "@/config/accounts";
 import manifest from "../../docs/screenshot-manifest.json";
 
 describe("Original Crocs comparison screenshots", () => {
-  it("preserves all six screenshot uploads in the configured order", () => {
+  it("preserves all eight screenshot uploads in the configured order", () => {
     const slots = account.queries.flatMap((query) => [
       query.screenshot,
       query.comparisonScreenshot,
     ]);
     expect(manifest.map((asset) => asset.path)).toEqual(slots);
-    expect(manifest).toHaveLength(6);
+    expect(manifest).toHaveLength(8);
     for (const asset of manifest) {
       const bytes = readFileSync(resolve(import.meta.dirname, "../../public", `.${asset.path}`));
       expect(bytes.length, asset.path).toBe(asset.bytes);
