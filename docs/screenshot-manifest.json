@@ -1,0 +1,38 @@
+[
+  {
+    "path": "/images/crocs/cream-sandals.png",
+    "source": "image (1).png",
+    "bytes": 297371,
+    "sha256": "3444817c3056d41f7f278c2040ea32b62cfef0fa37d9301503d0f6619ac54a97"
+  },
+  {
+    "path": "/images/crocs/boot-barn-cream-boots.png",
+    "source": "image (2).png",
+    "bytes": 263714,
+    "sha256": "f3d68e64c5e291da9ec752aa01664aacf98c1f25c84135899ec3b0ac6f091c82"
+  },
+  {
+    "path": "/images/crocs/gift-for-dad.png",
+    "source": "image (3).png",
+    "bytes": 42512,
+    "sha256": "510d0eb2c6dcac18745026048a38abe2d4c2c03f13e61688ed8c38d6fa64dafa"
+  },
+  {
+    "path": "/images/crocs/asics-gift-for-dad.png",
+    "source": "image (4).png",
+    "bytes": 287502,
+    "sha256": "65fa33cc51cbfae7f6cb94ea7f8d57bac48b185e9997fddd14e5283f65ac9a1e"
+  },
+  {
+    "path": "/images/crocs/pink-bag.png",
+    "source": "image (5).png",
+    "bytes": 302877,
+    "sha256": "9fe681185c940595d76f12e682410051bdedc22f679ca6b22f21a7f89b1f2d60"
+  },
+  {
+    "path": "/images/crocs/pacsun-pink-bag.png",
+    "source": "image (6).png",
+    "bytes": 349770,
+    "sha256": "e089571b13a6cd1a9458c52c72adcaa8f5df4d646e2bdc620b2dfcf510d62a39"
+  }
+]
