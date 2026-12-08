@@ -139,13 +139,13 @@ export function Hero({ selectQuery }: { selectQuery: (index: number) => void }) 
             </span>
           </div>
           <h1 className="mt-6 text-4xl font-semibold leading-[1.04] sm:text-5xl md:text-7xl">
-            Crocs has the right products.{" "}
-            <span className="text-sky">Cimulate helps shoppers find them.</span>
+            Your Products Are More Than Their Metadata.{" "}
+            <span className="block text-sky">Your Search Should Understand That.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg text-navy-muted md:text-xl">
-            Connect shoppers with the products they're looking for — from everyday footwear to
-            accessories and gifts — without requiring them to know exact product names, catalog
-            terminology or collection names.
+            Unlock more intelligence from Crocs' existing catalog, product imagery and shopper
+            behavior — without requiring your team to constantly enrich product data, create tags or
+            manually tune relevance.
           </p>
           <form
             className="relative mt-10 max-w-xl"
@@ -201,8 +201,8 @@ export function Hero({ selectQuery }: { selectQuery: (index: number) => void }) 
                 className="pointer-events-none absolute inset-x-0 top-0 h-0.5 bg-brand"
               />
               <p className="text-xl font-bold leading-[1.18] tracking-tight md:text-2xl">
-                <span className="block text-navy-foreground">Beyond Keywords.</span>
-                <span className="mt-1 block text-sky">Built for Conversion.</span>
+                <span className="block text-navy-foreground">Less Manual Effort.</span>
+                <span className="mt-1 block text-sky">More Intelligent Discovery.</span>
               </p>
             </div>
           </div>
@@ -369,11 +369,15 @@ export function SearchComparison({
       <div className="reveal max-w-4xl">
         <Eyebrow>01 · The search experience today</Eyebrow>
         <h2 className="text-4xl font-semibold md:text-6xl">
-          Simple Searches. <span className="text-gradient">Missed Opportunities.</span>
+          How Much Work Goes Into <span className="text-gradient">Getting Search Right?</span>
         </h2>
         <p className="mt-6 text-lg text-muted-foreground">
-          Compare Crocs' current search experience with live search screenshots from other retailers
-          powered by Cimulate. Each screenshot shows results from that retailer's own catalog.
+          Shoppers describe products in ways that don't always align with catalog terminology,
+          product attributes or existing tags. Delivering relevant results shouldn't require
+          merchandising teams to anticipate every possible way a customer might search.
+        </p>
+        <p className="mt-3 text-sm text-muted-foreground">
+          Each screenshot shows results from the named retailer’s own catalog.
         </p>
       </div>
       <div className="reveal mt-10">
@@ -413,8 +417,15 @@ export function SearchComparison({
             </article>
           ))}
         </div>
-        {q.takeaway && <p className="mt-8 text-xl font-semibold">{q.takeaway}</p>}
+        <div className="mt-6 rounded-2xl border border-primary/15 bg-secondary/65 p-5">
+          <p className="text-sm font-semibold text-primary">What Cimulate can help understand</p>
+          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{q.modelInsight}</p>
+          {q.takeaway && <p className="mt-3 text-sm font-semibold">{q.takeaway}</p>}
+        </div>
       </div>
+      <p className="reveal mt-8 text-xl font-semibold">
+        Your team shouldn't have to predict every search query to deliver relevant results.
+      </p>
       <Lightbox src={zoom} onClose={closeZoom} />
     </section>
   );
@@ -425,15 +436,14 @@ export function Business() {
     <section id="outcomes" className="py-24">
       <div className="mx-auto max-w-7xl px-6">
         <div className="reveal">
-          <Eyebrow>04 · Customer Success Metrics</Eyebrow>
+          <Eyebrow>06 · Customer Success Metrics</Eyebrow>
           <h2 className="text-4xl font-semibold md:text-5xl">
             Better discovery. Measurable business impact.
           </h2>
         </div>
         <p className="reveal mt-5 max-w-3xl text-lg text-muted-foreground">
-          For Crocs, better relevance across footwear and accessories could help shoppers find the
-          right color, style or gift, discover new launches and convert more often while reducing
-          manual search upkeep.
+          Better discovery can help Crocs shoppers find the right footwear or accessory, while
+          giving merchandisers more time to focus on launches, sell-through and conversion.
         </p>
         <div className="reveal mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {a.outcomes.map((m) => (
@@ -460,7 +470,7 @@ export function Proof() {
     <section id="customers" className="bg-secondary py-24">
       <div className="mx-auto max-w-7xl px-6">
         <div className="reveal max-w-4xl">
-          <Eyebrow>02 · Real Customer Search Examples</Eyebrow>
+          <Eyebrow>05 · Real Customer Search Examples</Eyebrow>
           <h2 className="text-4xl font-semibold md:text-5xl">
             Different Shoppers. Different Intentions. One Smarter Search.
           </h2>
@@ -507,7 +517,6 @@ export function Proof() {
   );
 }
 
-/* 7 — Close */
 export function Closing() {
   return (
     <section className="relative overflow-hidden bg-navy py-28 text-navy-foreground md:py-36">
@@ -516,15 +525,24 @@ export function Closing() {
       <div className="reveal relative mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-[1fr_260px]">
         <div>
           <h2 className="text-4xl font-semibold leading-[1.08] md:text-6xl">
-            Crocs understands individuality. Cimulate understands shopping intent.
+            More Intelligence. Less Manual Maintenance.
           </h2>
           <p className="mt-8 max-w-2xl text-lg leading-relaxed md:text-xl">
-            Give shoppers the freedom to discover products in their own words, while delivering more
-            relevant results across footwear, accessories, collections and shopping occasions.
+            Crocs shouldn't have to constantly enrich its catalog, anticipate every shopper query or
+            manually correct relevance to deliver an intuitive product discovery experience.
           </p>
+          <p className="mt-4 max-w-2xl leading-relaxed text-navy-muted">
+            Cimulate combines a commerce-specific Small Language Model, visual product
+            understanding, real shopper behavior and simulated shopping journeys to connect shoppers
+            with relevant products while reducing the operational burden on merchandising teams.
+          </p>
+          <ul className="mt-6 list-disc space-y-2 pl-5 font-semibold marker:text-sky">
+            <li>Understand more from the product data you already have.</li>
+            <li>Connect shoppers with products that meet their needs.</li>
+            <li>Give your merchandising team time back to focus on growth.</li>
+          </ul>
           <p className="mt-8 inline-block rounded-2xl bg-primary px-6 py-4 text-lg font-semibold text-primary-foreground">
-            Turn better discovery into stronger commercial outcomes while giving merchandisers more
-            time to focus on strategy.
+            That's the Cimulate difference.
           </p>
         </div>
         <div className="relative mx-auto w-56 md:w-64">
