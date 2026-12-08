@@ -6,6 +6,8 @@ export const account = {
   queries: [
     {
       id: "cream-sandals",
+      modelInsight:
+        "Shoppers may say cream, ivory, beige or off-white for similar shades. Visual product understanding helps the model recognize colors from imagery, reducing the need to maintain a synonym or tag for every variation.",
       query: "cream sandals",
       screenshot: "/images/crocs/cream-sandals.png",
       retailer: "Boot Barn",
@@ -18,6 +20,8 @@ export const account = {
     },
     {
       id: "gift-for-dad",
+      modelInsight:
+        "The shopper names a recipient and a gifting occasion. A commerce-specific SLM can connect that mission to relevant product types and characteristics, reducing the need to tag each product for every gifting occasion.",
       query: "gift for dad",
       screenshot: "/images/crocs/gift-for-dad.png",
       retailer: "ASICS",
@@ -31,6 +35,8 @@ export const account = {
     },
     {
       id: "pink-bag",
+      modelInsight:
+        "The query asks for a bag in a specific color. The model can combine product purpose and visual attributes to distinguish pink bags from bag charms and related accessories.",
       query: "pink bag",
       screenshot: "/images/crocs/pink-bag.png",
       retailer: "PacSun",
@@ -44,6 +50,8 @@ export const account = {
     },
     {
       id: "back-to-school-shoes",
+      modelInsight:
+        "The occasion suggests footwear for students, including younger shoppers. A commerce-specific SLM can learn the relationship between the occasion, likely audience and product purpose, even when applicable products lack an explicit back-to-school tag.",
       query: "back to school shoes",
       screenshot: "/images/crocs/back-to-school-shoes.webp",
       retailer: "ASICS",
