@@ -4,7 +4,6 @@ import { account } from "@/config/accounts";
 import { Button } from "@/components/ui/button";
 import { Search, X, ZoomIn } from "lucide-react";
 import astro from "@/assets/characters/astro-trim.png";
-import einstein from "@/assets/characters/einstein.png";
 
 const a = account;
 
@@ -112,21 +111,13 @@ export function Cloud({ className = "" }: { className?: string }) {
   );
 }
 
-const characters = { Astro: astro, Einstein: einstein };
-
 /** Approved Salesforce character artwork, shown at its natural proportions on a transparent background. */
-export function Mascot({
-  name,
-  className = "",
-}: {
-  name: keyof typeof characters;
-  className?: string;
-}) {
+function Mascot({ className = "" }: { className?: string }) {
   return (
     <img
-      data-mascot={name}
-      src={characters[name]}
-      alt={`Salesforce ${name}`}
+      data-mascot="Astro"
+      src={astro}
+      alt="Salesforce Astro"
       className={`h-auto w-full object-contain drop-shadow-[0_24px_40px_rgba(3,45,96,0.35)] ${className}`}
     />
   );
@@ -202,7 +193,7 @@ export function Hero({ selectQuery }: { selectQuery: (index: number) => void }) 
           <div className="rounded-[2rem] border border-sky/20 bg-navy/40 p-6 shadow-glow backdrop-blur">
             <div className="relative">
               <Cloud className="pointer-events-none absolute inset-x-6 bottom-2 text-sky/15" />
-              <Mascot name="Astro" className="animate-float relative" />
+              <Mascot className="animate-float relative" />
             </div>
             <div className="relative mt-6 overflow-hidden rounded-2xl border border-sky/25 bg-primary/10 px-5 py-6 text-center shadow-glow">
               <span
@@ -378,8 +369,7 @@ export function SearchComparison({
       <div className="reveal max-w-4xl">
         <Eyebrow>01 · The search experience today</Eyebrow>
         <h2 className="text-4xl font-semibold md:text-6xl">
-          Your Navigation Knows Your Products.{" "}
-          <span className="text-gradient">Does Your Search?</span>
+          Simple Searches. <span className="text-gradient">Missed Opportunities.</span>
         </h2>
         <p className="mt-6 text-lg text-muted-foreground">
           Compare Crocs' current search experience with live search screenshots from other retailers
@@ -423,6 +413,7 @@ export function SearchComparison({
             </article>
           ))}
         </div>
+        {q.takeaway && <p className="mt-8 text-xl font-semibold">{q.takeaway}</p>}
       </div>
       <Lightbox src={zoom} onClose={closeZoom} />
     </section>
@@ -434,7 +425,7 @@ export function Business() {
     <section id="outcomes" className="py-24">
       <div className="mx-auto max-w-7xl px-6">
         <div className="reveal">
-          <Eyebrow>06 · Customer Success Metrics</Eyebrow>
+          <Eyebrow>04 · Customer Success Metrics</Eyebrow>
           <h2 className="text-4xl font-semibold md:text-5xl">
             Better discovery. Measurable business impact.
           </h2>
@@ -538,7 +529,7 @@ export function Closing() {
         </div>
         <div className="relative mx-auto w-56 md:w-64">
           <Cloud className="pointer-events-none absolute inset-x-0 bottom-0 text-sky/15" />
-          <Mascot name="Astro" className="animate-float relative" />
+          <Mascot className="animate-float relative" />
         </div>
       </div>
     </section>

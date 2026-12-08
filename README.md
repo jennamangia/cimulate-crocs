@@ -11,7 +11,7 @@ npm ci
 npm run dev -- --host 0.0.0.0 --port 3000
 ```
 
-Open the homepage and select each of the three search comparisons. Either screenshot can be opened at full size.
+Open the homepage and select each of the four search comparisons. Either screenshot can be opened at full size.
 
 ```sh
 npm test

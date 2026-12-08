@@ -8,7 +8,7 @@ import {
   Closing,
   useReveal,
 } from "@/components/microsite/Sections";
-import { CommerceModel, Comparison, Integration } from "@/components/microsite/Understanding";
+import { Comparison } from "@/components/microsite/Understanding";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -40,8 +40,6 @@ function Index() {
       <SearchComparison active={active} setActive={setActive} />
       <Proof />
       <Comparison />
-      <CommerceModel />
-      <Integration />
       <Business />
       <Closing />
     </main>

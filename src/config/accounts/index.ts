@@ -2,7 +2,7 @@ import pacsun from "@/assets/customers/pacsun-v3.png";
 import westMarine from "@/assets/customers/west-marine-v2.png";
 
 export const account = {
-  heroSearches: ["Cream sandals", "Gift for dad", "Pink bag"],
+  heroSearches: ["Cream sandals", "Gift for dad", "Pink bag", "Back to school shoes"],
   queries: [
     {
       id: "cream-sandals",
@@ -41,6 +41,21 @@ export const account = {
         "A pink bag appears among the results, while bag charms occupy several prominent positions.",
       resultSummary:
         "PacSun leads with bags in pink and related shades, matching both the product type and the color at the top of the results.",
+    },
+    {
+      id: "back-to-school-shoes",
+      query: "back to school shoes",
+      screenshot: "/images/crocs/back-to-school-shoes.webp",
+      retailer: "ASICS",
+      comparisonQuery: "back to school shoes",
+      comparisonScreenshot: "/images/crocs/asics-back-to-school-shoes.webp",
+      focus: "Occasion-Based Intent & Audience Understanding",
+      observation:
+        "Crocs returns a mixture of general footwear, slippers, backpacks, Jibbitz charms, and shoe care accessories. The first explicitly children's footwear result appears in position eight, despite the strong association between back-to-school shopping and students.",
+      resultSummary:
+        "Cimulate recognizes the likely shopping intent behind “back to school shoes” without requiring the shopper to explicitly specify an age group. All six of the first visible results are children's footwear, including preschool and grade-school shoes.",
+      takeaway:
+        "Understanding the shopping occasion — not just the words in the query — helps surface the right products for the right audience.",
     },
   ],
   outcomes: [

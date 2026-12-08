@@ -36,7 +36,7 @@ console.log(
 );
 
 const screenshots = JSON.parse(await readFile(resolve("docs/screenshot-manifest.json"), "utf8"));
-assert.equal(screenshots.length, 6);
+assert.equal(screenshots.length, 8);
 for (const screenshot of screenshots) {
   const file = resolve(output, "static", `.${screenshot.path}`);
   const bytes = await readFile(file);
@@ -46,4 +46,4 @@ for (const screenshot of screenshots) {
     screenshot.path,
   );
 }
-console.log("All six original uploaded screenshots are packaged with matching SHA-256 hashes.");
+console.log("All eight original uploaded screenshots are packaged with matching SHA-256 hashes.");
