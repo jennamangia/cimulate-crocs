@@ -49,7 +49,7 @@ export const account = {
       observation:
         "A pink bag appears among the results, while bag charms occupy several prominent positions.",
       resultSummary:
-        "PacSun leads with bags in pink and related shades, matching both the product type and the color at the top of the results.",
+        "PacSun leads with bags in various shades of pink, matching both the intended product type and color at the top of the results.",
     },
     {
       id: "back-to-school-shoes",

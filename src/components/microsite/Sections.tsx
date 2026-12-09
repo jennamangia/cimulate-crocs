@@ -376,9 +376,6 @@ export function SearchComparison({
           product attributes or existing tags. Delivering relevant results shouldn't require
           merchandising teams to anticipate every possible way a customer might search.
         </p>
-        <p className="mt-3 text-sm text-muted-foreground">
-          Each screenshot shows results from the named retailer’s own catalog.
-        </p>
       </div>
       <div className="reveal mt-10">
         <QueryTabs active={active} setActive={setActive} />
