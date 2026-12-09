@@ -1,15 +1,15 @@
 [
   {
-    "path": "/images/crocs/cream-sandals.png",
-    "source": "image (1).png",
-    "bytes": 297371,
-    "sha256": "3444817c3056d41f7f278c2040ea32b62cfef0fa37d9301503d0f6619ac54a97"
+    "path": "/images/crocs/sparkly-shoes-crocs.png",
+    "source": "crocs new/sparkly shoes crocs.png",
+    "bytes": 413157,
+    "sha256": "e06188086a511d1d7f9ccc0ab02c98f2adf2c28fb2f0d1a024e75d478b7b3f32"
   },
   {
-    "path": "/images/crocs/boot-barn-cream-boots.png",
-    "source": "image (2).png",
-    "bytes": 263714,
-    "sha256": "f3d68e64c5e291da9ec752aa01664aacf98c1f25c84135899ec3b0ac6f091c82"
+    "path": "/images/crocs/sparkly-shoes-boot-barn.png",
+    "source": "crocs new/sparkly shoes boot barn.png",
+    "bytes": 867289,
+    "sha256": "d0242f39dca7cb5ce976a64f820b2c25b1d85a4f1070631317a8d02a6f3add58"
   },
   {
     "path": "/images/crocs/gift-for-dad.png",

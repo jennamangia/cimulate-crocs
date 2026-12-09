@@ -2,21 +2,24 @@ import pacsun from "@/assets/customers/pacsun-v3.png";
 import westMarine from "@/assets/customers/west-marine-v2.png";
 
 export const account = {
-  heroSearches: ["Cream sandals", "Gift for dad", "Pink bag", "Back to school shoes"],
+  heroSearches: ["Sparkly shoes", "Gift for dad", "Pink bag", "Back to school shoes"],
   queries: [
     {
-      id: "cream-sandals",
+      id: "sparkly-shoes",
       modelInsight:
-        "Shoppers may say cream, ivory, beige or off-white for similar shades. Visual product understanding helps the model recognize colors from imagery, reducing the need to maintain a synonym or tag for every variation.",
-      query: "cream sandals",
-      screenshot: "/images/crocs/cream-sandals.png",
+        "Cimulate's commerce-specific Small Language Model, enriched by computer vision and informed by real and simulated shopping journeys, builds a deeper understanding of products and how shoppers describe them. This reduces reliance on manually anticipating and maintaining every possible product descriptor, synonym or tag.",
+      query: "sparkly shoes",
+      screenshot: "/images/crocs/sparkly-shoes-crocs.png",
       retailer: "Boot Barn",
-      comparisonQuery: "cream boots",
-      comparisonScreenshot: "/images/crocs/boot-barn-cream-boots.png",
-      focus: "Visual attribute understanding",
-      observation: "Black sandals lead the visible results, and charms appear among the footwear.",
+      comparisonQuery: "sparkly shoes",
+      comparisonScreenshot: "/images/crocs/sparkly-shoes-boot-barn.png",
+      focus: "Visual Product Understanding Beyond Metadata",
+      observation:
+        "Seven of the first eight results are charms or accessories, despite the shopper explicitly searching for shoes. The first relevant footwear result, the Kids' Saturday Glitter Sandal, appears in position eight.",
       resultSummary:
-        "The visible results feature cream and off-white boots. Shoppers can describe the shade in their own words instead of using an exact catalog color name.",
+        "Cimulate surfaces footwear featuring rhinestones, glitter and embellishments. None of the six visible product titles explicitly uses the word “sparkly.” The results reflect both the visual characteristic the shopper describes and the product type they intend to purchase.",
+      takeaway:
+        "Your team shouldn't have to tag every glitter, rhinestone or embellished product as “sparkly” for shoppers to discover it.",
     },
     {
       id: "gift-for-dad",
